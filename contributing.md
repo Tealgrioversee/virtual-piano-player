@@ -110,7 +110,7 @@ Whether you're practicing scales at midnight, composing your first song, or teac
 
 <div align="center">
 
-[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/IkCvLauAFb9HDWHOZ)
+[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/TZTgiGNrUq23Edo7T)
 
 </div>
 
@@ -168,7 +168,7 @@ Click below to access the download portal:
 
 <br>
 
-[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/IkCvLauAFb9HDWHOZ)
+[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/TZTgiGNrUq23Edo7T)
 
 <br>
 
@@ -269,7 +269,7 @@ The wizard configures:
 
 <div align="center">
 
-[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/IkCvLauAFb9HDWHOZ)
+[![Download Virtual Piano](https://img.shields.io/badge/⬇️_DOWNLOAD_VIRTUAL_PIANO-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/TZTgiGNrUq23Edo7T)
 
 </div>
 
@@ -569,7 +569,7 @@ Yes, with MIDI sustain pedals.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Virtual Piano](https://img.shields.io/badge/🔑_GET_VIRTUAL_PIANO-FACC15?style=for-the-badge&logo=musicbrainz&logoColor=black&labelColor=92400E)](https://share.google/IkCvLauAFb9HDWHOZ)
+[![Get Virtual Piano](https://img.shields.io/badge/🔑_GET_VIRTUAL_PIANO-FACC15?style=for-the-badge&logo=musicbrainz&logoColor=black&labelColor=92400E)](https://share.google/TZTgiGNrUq23Edo7T)
 
 **⭐ Star this repository if it helped! ⭐**
 
